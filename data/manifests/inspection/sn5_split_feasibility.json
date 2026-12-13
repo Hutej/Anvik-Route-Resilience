@@ -1,0 +1,568 @@
+{
+ "grid": {
+  "rows": 49,
+  "cols": 30,
+  "tiles": 1016,
+  "occupancy": 0.691156462585034,
+  "max_grid_rounding_error_cols_rows": [
+   3.923839735264778e-05,
+   6.494632027198577e-05
+  ],
+  "contiguous_components_8conn": 1,
+  "component_sizes": [
+   1016
+  ],
+  "tile_size_m_approx": [
+   385,
+   404
+  ]
+ },
+ "density_by_row_band": {
+  "(-0.048, 8.0]": 11.069490611346104,
+  "(8.0, 16.0]": 10.401060719808463,
+  "(16.0, 24.0]": 8.159054287221387,
+  "(24.0, 32.0]": 10.389575573866427,
+  "(32.0, 40.0]": 5.237856407251083,
+  "(40.0, 48.0]": 2.7313870964272717
+ },
+ "density_by_col_band": {
+  "(-0.029, 4.833]": 1.0245027867616678,
+  "(4.833, 9.667]": 5.255117230602112,
+  "(9.667, 14.5]": 12.724856588832612,
+  "(14.5, 19.333]": 12.110249917083767,
+  "(19.333, 24.167]": 9.384477579459736,
+  "(24.167, 29.0]": 10.097177682722549
+ },
+ "moran_like_neighbor_density_corr": 0.7573739918195612,
+ "strategies": {
+  "blocks3x3_buffer0": {
+   "tiles_kept_frac": 1.0,
+   "per_split": {
+    "test": {
+     "tiles": 149,
+     "nonempty": 97,
+     "empty_frac": 0.348993288590604,
+     "km_roads": 226.88191001180093,
+     "mean_dens": 9.784325908191017,
+     "mean_veg": 0.3607295397264924,
+     "mean_nodata": 0.025439422580517054
+    },
+    "train": {
+     "tiles": 717,
+     "nonempty": 443,
+     "empty_frac": 0.3821478382147838,
+     "km_roads": 949.2044589236658,
+     "mean_dens": 8.50676699400699,
+     "mean_veg": 0.36320337323146706,
+     "mean_nodata": 0.045204640472712575
+    },
+    "val": {
+     "tiles": 150,
+     "nonempty": 101,
+     "empty_frac": 0.32666666666666666,
+     "km_roads": 221.42653489402193,
+     "mean_dens": 9.484813189044818,
+     "mean_veg": 0.3933223552555275,
+     "mean_nodata": 0.043956950690335304
+    }
+   },
+   "kept_share": {
+    "train": 0.7057086614173228,
+    "val": 0.14763779527559054,
+    "test": 0.1466535433070866
+   }
+  },
+  "blocks3x3_buffer1": {
+   "tiles_kept_frac": 0.5019685039370079,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 506,
+     "nonempty": 341,
+     "empty_frac": 0.32608695652173914,
+     "km_roads": 728.2394583297098,
+     "mean_dens": 9.247998798603426,
+     "mean_veg": 0.37854175797578987,
+     "mean_nodata": 0.020768147905606094
+    },
+    "test": {
+     "tiles": 37,
+     "nonempty": 15,
+     "empty_frac": 0.5945945945945946,
+     "km_roads": 39.960123530811124,
+     "mean_dens": 6.939867374250445,
+     "mean_veg": 0.4929920823543633,
+     "mean_nodata": 0.048366368143291226
+    },
+    "train": {
+     "tiles": 441,
+     "nonempty": 269,
+     "empty_frac": 0.3900226757369615,
+     "km_roads": 594.00713686753,
+     "mean_dens": 8.654896573885077,
+     "mean_veg": 0.33448177858319933,
+     "mean_nodata": 0.06288556266688135
+    },
+    "val": {
+     "tiles": 32,
+     "nonempty": 16,
+     "empty_frac": 0.5,
+     "km_roads": 35.30618510143782,
+     "mean_dens": 7.089581229883675,
+     "mean_veg": 0.4960803867651993,
+     "mean_nodata": 0.08640538091715977
+    }
+   },
+   "kept_share": {
+    "train": 0.8647058823529412,
+    "val": 0.06274509803921569,
+    "test": 0.07254901960784314
+   }
+  },
+  "blocks4x4_buffer0": {
+   "tiles_kept_frac": 0.9931102362204725,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 7,
+     "nonempty": 0,
+     "empty_frac": 1.0,
+     "km_roads": 0.0,
+     "mean_dens": 0.0,
+     "mean_veg": 0.11583339435604358,
+     "mean_nodata": 0.16059019442096364
+    },
+    "test": {
+     "tiles": 157,
+     "nonempty": 103,
+     "empty_frac": 0.34394904458598724,
+     "km_roads": 233.0915163316718,
+     "mean_dens": 9.53944770672951,
+     "mean_veg": 0.28755760068325553,
+     "mean_nodata": 0.06409879395469792
+    },
+    "train": {
+     "tiles": 690,
+     "nonempty": 430,
+     "empty_frac": 0.37681159420289856,
+     "km_roads": 912.4481992272288,
+     "mean_dens": 8.497606044900282,
+     "mean_veg": 0.40324753417786546,
+     "mean_nodata": 0.03541676357087728
+    },
+    "val": {
+     "tiles": 162,
+     "nonempty": 108,
+     "empty_frac": 0.3333333333333333,
+     "km_roads": 251.9731882705881,
+     "mean_dens": 9.99319143483005,
+     "mean_veg": 0.3022573929879496,
+     "mean_nodata": 0.04426256118050989
+    }
+   },
+   "kept_share": {
+    "train": 0.6838453914767096,
+    "val": 0.1605550049554014,
+    "test": 0.155599603567889
+   }
+  },
+  "blocks4x4_buffer1": {
+   "tiles_kept_frac": 0.5954724409448819,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 411,
+     "nonempty": 289,
+     "empty_frac": 0.29683698296836986,
+     "km_roads": 667.9884896507662,
+     "mean_dens": 10.442638669268726,
+     "mean_veg": 0.3425793860396519,
+     "mean_nodata": 0.02448725291178969
+    },
+    "test": {
+     "tiles": 59,
+     "nonempty": 31,
+     "empty_frac": 0.4745762711864407,
+     "km_roads": 68.87971706343028,
+     "mean_dens": 7.502297011085322,
+     "mean_veg": 0.2740942995192306,
+     "mean_nodata": 0.061223187243004705
+    },
+    "train": {
+     "tiles": 486,
+     "nonempty": 284,
+     "empty_frac": 0.4156378600823045,
+     "km_roads": 580.9342617599831,
+     "mean_dens": 7.681581843198206,
+     "mean_veg": 0.4138401667818936,
+     "mean_nodata": 0.049967447098643675
+    },
+    "val": {
+     "tiles": 60,
+     "nonempty": 37,
+     "empty_frac": 0.38333333333333336,
+     "km_roads": 79.71043535530899,
+     "mean_dens": 8.535494681039783,
+     "mean_veg": 0.25109768207677585,
+     "mean_nodata": 0.08058559171597633
+    }
+   },
+   "kept_share": {
+    "train": 0.8033057851239669,
+    "val": 0.09917355371900827,
+    "test": 0.09752066115702479
+   }
+  },
+  "blocks6x6_buffer0": {
+   "tiles_kept_frac": 0.985236220472441,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 15,
+     "nonempty": 0,
+     "empty_frac": 1.0,
+     "km_roads": 0.0,
+     "mean_dens": 0.0,
+     "mean_veg": 0.40983985745162566,
+     "mean_nodata": 0.24415274161735698
+    },
+    "test": {
+     "tiles": 154,
+     "nonempty": 100,
+     "empty_frac": 0.35064935064935066,
+     "km_roads": 245.12944227180247,
+     "mean_dens": 10.227342007755794,
+     "mean_veg": 0.31515171916389106,
+     "mean_nodata": 0.0388634519326827
+    },
+    "train": {
+     "tiles": 676,
+     "nonempty": 425,
+     "empty_frac": 0.371301775147929,
+     "km_roads": 892.2863799476748,
+     "mean_dens": 8.481498089509351,
+     "mean_veg": 0.38558994342876096,
+     "mean_nodata": 0.041406551766394725
+    },
+    "val": {
+     "tiles": 171,
+     "nonempty": 116,
+     "empty_frac": 0.3216374269005848,
+     "km_roads": 260.09708161001123,
+     "mean_dens": 9.774474243727965,
+     "mean_veg": 0.33815268388118347,
+     "mean_nodata": 0.030161708017578462
+    }
+   },
+   "kept_share": {
+    "train": 0.6753246753246753,
+    "val": 0.17082917082917082,
+    "test": 0.15384615384615385
+   }
+  },
+  "blocks6x6_buffer1": {
+   "tiles_kept_frac": 0.7293307086614174,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 275,
+     "nonempty": 175,
+     "empty_frac": 0.36363636363636365,
+     "km_roads": 383.6782007444031,
+     "mean_dens": 8.963733918364888,
+     "mean_veg": 0.30347060038871176,
+     "mean_nodata": 0.03066541151156536
+    },
+    "test": {
+     "tiles": 63,
+     "nonempty": 44,
+     "empty_frac": 0.30158730158730157,
+     "km_roads": 108.11666380740833,
+     "mean_dens": 11.027021922248897,
+     "mean_veg": 0.30574726544390846,
+     "mean_nodata": 0.090186681694374
+    },
+    "train": {
+     "tiles": 581,
+     "nonempty": 357,
+     "empty_frac": 0.3855421686746988,
+     "km_roads": 755.6535207267323,
+     "mean_dens": 8.358447661239476,
+     "mean_veg": 0.4255301568718755,
+     "mean_nodata": 0.04520671867520802
+    },
+    "val": {
+     "tiles": 97,
+     "nonempty": 65,
+     "empty_frac": 0.32989690721649484,
+     "km_roads": 150.0645185509451,
+     "mean_dens": 9.937640964412747,
+     "mean_veg": 0.2393232921867706,
+     "mean_nodata": 0.024906094064539745
+    }
+   },
+   "kept_share": {
+    "train": 0.7840755735492577,
+    "val": 0.13090418353576247,
+    "test": 0.08502024291497975
+   }
+  },
+  "blocks8x8_buffer0": {
+   "tiles_kept_frac": 0.9911417322834646,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 9,
+     "nonempty": 0,
+     "empty_frac": 1.0,
+     "km_roads": 0.0,
+     "mean_dens": 0.0,
+     "mean_veg": 0.07021014841459489,
+     "mean_nodata": 0.16382011834319526
+    },
+    "test": {
+     "tiles": 155,
+     "nonempty": 109,
+     "empty_frac": 0.2967741935483871,
+     "km_roads": 262.5160235103086,
+     "mean_dens": 10.88144446602832,
+     "mean_veg": 0.44473999927297786,
+     "mean_nodata": 0.05442061462111089
+    },
+    "train": {
+     "tiles": 677,
+     "nonempty": 428,
+     "empty_frac": 0.36779911373707536,
+     "km_roads": 918.1707474411714,
+     "mean_dens": 8.714760776027466,
+     "mean_veg": 0.3333212214110974,
+     "mean_nodata": 0.0407273107076993
+    },
+    "val": {
+     "tiles": 175,
+     "nonempty": 104,
+     "empty_frac": 0.4057142857142857,
+     "km_roads": 216.8261328780086,
+     "mean_dens": 7.962408775858354,
+     "mean_veg": 0.4453646582639002,
+     "mean_nodata": 0.03036444632290786
+    }
+   },
+   "kept_share": {
+    "train": 0.6722939424031777,
+    "val": 0.17378351539225423,
+    "test": 0.15392254220456802
+   }
+  },
+  "blocks8x8_buffer1": {
+   "tiles_kept_frac": 0.7785433070866141,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 225,
+     "nonempty": 131,
+     "empty_frac": 0.4177777777777778,
+     "km_roads": 258.99872499899067,
+     "mean_dens": 7.396108527135219,
+     "mean_veg": 0.40950651846876573,
+     "mean_nodata": 0.032477861932938855
+    },
+    "test": {
+     "tiles": 98,
+     "nonempty": 59,
+     "empty_frac": 0.3979591836734694,
+     "km_roads": 123.4992251182992,
+     "mean_dens": 8.096049475793384,
+     "mean_veg": 0.5748980104624943,
+     "mean_nodata": 0.023818940949160733
+    },
+    "train": {
+     "tiles": 615,
+     "nonempty": 406,
+     "empty_frac": 0.33983739837398375,
+     "km_roads": 929.2125536435117,
+     "mean_dens": 9.70877876180667,
+     "mean_veg": 0.3248106267641845,
+     "mean_nodata": 0.04594801654880453
+    },
+    "val": {
+     "tiles": 78,
+     "nonempty": 45,
+     "empty_frac": 0.4230769230769231,
+     "km_roads": 85.80240006868708,
+     "mean_dens": 7.07054189276819,
+     "mean_veg": 0.3195687970995922,
+     "mean_nodata": 0.06276844181459564
+    }
+   },
+   "kept_share": {
+    "train": 0.7774968394437421,
+    "val": 0.0986093552465234,
+    "test": 0.12389380530973451
+   }
+  },
+  "blocks10x10_buffer0": {
+   "tiles_kept_frac": 0.9744094488188977,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 26,
+     "nonempty": 4,
+     "empty_frac": 0.8461538461538461,
+     "km_roads": 2.11419886188037,
+     "mean_dens": 0.5224604501283473,
+     "mean_veg": 0.05201652858247652,
+     "mean_nodata": 0.1671066909421939
+    },
+    "test": {
+     "tiles": 140,
+     "nonempty": 101,
+     "empty_frac": 0.2785714285714286,
+     "km_roads": 260.4241941838104,
+     "mean_dens": 11.95313328844541,
+     "mean_veg": 0.17980942022980995,
+     "mean_nodata": 0.03509108199492814
+    },
+    "train": {
+     "tiles": 657,
+     "nonempty": 404,
+     "empty_frac": 0.3850837138508371,
+     "km_roads": 840.7931838630559,
+     "mean_dens": 8.222815179070684,
+     "mean_veg": 0.414945387161131,
+     "mean_nodata": 0.04405360388353012
+    },
+    "val": {
+     "tiles": 193,
+     "nonempty": 132,
+     "empty_frac": 0.3160621761658031,
+     "km_roads": 294.1813269207419,
+     "mean_dens": 9.795472894534003,
+     "mean_veg": 0.38351816256143817,
+     "mean_nodata": 0.023808293221326302
+    }
+   },
+   "kept_share": {
+    "train": 0.6636363636363637,
+    "val": 0.19494949494949496,
+    "test": 0.1414141414141414
+   }
+  },
+  "blocks10x10_buffer1": {
+   "tiles_kept_frac": 0.8494094488188977,
+   "per_split": {
+    "excluded_buffer": {
+     "tiles": 153,
+     "nonempty": 104,
+     "empty_frac": 0.3202614379084967,
+     "km_roads": 225.46099076051433,
+     "mean_dens": 9.46998344089584,
+     "mean_veg": 0.29120914830496253,
+     "mean_nodata": 0.035501608848667675
+    },
+    "test": {
+     "tiles": 161,
+     "nonempty": 125,
+     "empty_frac": 0.2236024844720497,
+     "km_roads": 275.6653987960663,
+     "mean_dens": 11.00287578970343,
+     "mean_veg": 0.3035225480346388,
+     "mean_nodata": 0.04109306111948252
+    },
+    "train": {
+     "tiles": 582,
+     "nonempty": 329,
+     "empty_frac": 0.43470790378006874,
+     "km_roads": 709.9185846385574,
+     "mean_dens": 7.836792717888915,
+     "mean_veg": 0.39168698663405965,
+     "mean_nodata": 0.04609467252282478
+    },
+    "val": {
+     "tiles": 120,
+     "nonempty": 83,
+     "empty_frac": 0.30833333333333335,
+     "km_roads": 186.46792963435053,
+     "mean_dens": 9.987955358079429,
+     "mean_veg": 0.43149930974399653,
+     "mean_nodata": 0.03267429487179487
+    }
+   },
+   "kept_share": {
+    "train": 0.6743916570104287,
+    "val": 0.13904982618771727,
+    "test": 0.186558516801854
+   }
+  },
+  "lat_bands_15_70_15": {
+   "per_split": {
+    "test_north": {
+     "tiles": 176,
+     "nonempty": 138,
+     "empty_frac": 0.2159090909090909,
+     "km_roads": 308.71305747040697,
+     "mean_dens": 11.274567791770721,
+     "mean_veg": 0.3462842087352627,
+     "mean_nodata": 0.016536044244217316
+    },
+    "train_middle": {
+     "tiles": 684,
+     "nonempty": 444,
+     "empty_frac": 0.3508771929824561,
+     "km_roads": 996.6568425559046,
+     "mean_dens": 9.362331860632263,
+     "mean_veg": 0.3725494005707896,
+     "mean_nodata": 0.03468614744454825
+    },
+    "val_south": {
+     "tiles": 156,
+     "nonempty": 59,
+     "empty_frac": 0.6217948717948718,
+     "km_roads": 92.14300380317704,
+     "mean_dens": 3.7934586497184646,
+     "mean_veg": 0.3679106576071285,
+     "mean_nodata": 0.10359022530723713
+    }
+   }
+  }
+ },
+ "proposal": {
+  "strategy": "spatial blocks of 6x6 tiles (~2.3x2.4 km), blocks assigned within density-sorted groups of 7 (1 test, 1 val, 5 train), 1-tile (~400 m) buffer with excluded tiles; seed-based, not finalized",
+  "per_split": {
+   "excluded_buffer": {
+    "tiles": 275,
+    "nonempty": 175,
+    "empty_frac": 0.36363636363636365,
+    "km_roads": 383.6782007444031,
+    "mean_dens": 8.963733918364888,
+    "mean_veg": 0.30347060038871176,
+    "mean_nodata": 0.03066541151156536
+   },
+   "test": {
+    "tiles": 63,
+    "nonempty": 44,
+    "empty_frac": 0.30158730158730157,
+    "km_roads": 108.11666380740833,
+    "mean_dens": 11.027021922248897,
+    "mean_veg": 0.30574726544390846,
+    "mean_nodata": 0.090186681694374
+   },
+   "train": {
+    "tiles": 581,
+    "nonempty": 357,
+    "empty_frac": 0.3855421686746988,
+    "km_roads": 755.6535207267323,
+    "mean_dens": 8.358447661239476,
+    "mean_veg": 0.4255301568718755,
+    "mean_nodata": 0.04520671867520802
+   },
+   "val": {
+    "tiles": 97,
+    "nonempty": 65,
+    "empty_frac": 0.32989690721649484,
+    "km_roads": 150.0645185509451,
+    "mean_dens": 9.937640964412747,
+    "mean_veg": 0.2393232921867706,
+    "mean_nodata": 0.024906094064539745
+   }
+  },
+  "block_counts": {
+   "excluded_buffer": 34,
+   "test": 5,
+   "train": 23,
+   "val": 5
+  }
+ }
+}

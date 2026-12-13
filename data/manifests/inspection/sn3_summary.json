@@ -1,0 +1,303 @@
+{
+ "n_tifs": 160,
+ "n_unreadable": 0,
+ "n_geojson": 40,
+ "pairing_problems": [
+  "AOI_4_Shanghai/img1227: unreadable geojson (0 bytes): JSONDecodeError",
+  "AOI_4_Shanghai/img1890: unreadable geojson (0 bytes): JSONDecodeError"
+ ],
+ "by_type": {
+  "MUL": {
+   "w": [
+    325
+   ],
+   "bands": 8,
+   "dtype": "uint16",
+   "gsd_x_m": 0.9869932372279466,
+   "vmax": 2047,
+   "nodata_tag": "{None}",
+   "crs": [
+    "EPSG:4326"
+   ]
+  },
+  "MUL-PanSharpen": {
+   "w": [
+    1300
+   ],
+   "bands": 8,
+   "dtype": "uint16",
+   "gsd_x_m": 0.24674830914106116,
+   "vmax": 2047,
+   "nodata_tag": "{None}",
+   "crs": [
+    "EPSG:4326"
+   ]
+  },
+  "PAN": {
+   "w": [
+    1300
+   ],
+   "bands": 1,
+   "dtype": "uint16",
+   "gsd_x_m": 0.24674830914106116,
+   "vmax": 2047,
+   "nodata_tag": "{None}",
+   "crs": [
+    "EPSG:4326"
+   ]
+  },
+  "RGB-PanSharpen": {
+   "w": [
+    1300
+   ],
+   "bands": 3,
+   "dtype": "uint16",
+   "gsd_x_m": 0.24674830914106116,
+   "vmax": 2047,
+   "nodata_tag": "{None}",
+   "crs": [
+    "EPSG:4326"
+   ]
+  }
+ },
+ "rgb_pansharpen_gsd_by_aoi": {
+  "AOI_2_Vegas": 0.24290730356279808,
+  "AOI_3_Paris": 0.19747091594517052,
+  "AOI_4_Shanghai": 0.2571000665212833,
+  "AOI_5_Khartoum": 0.2895149505349928
+ },
+ "nodata_frac_max": 0.9272479289940828,
+ "geojson": {
+  "crs": {
+   "urn:ogc:def:crs:OGC:1.3:CRS84": 38,
+   "null": 2
+  },
+  "geom_types": {
+   "LineString": 830,
+   "MultiLineString": 9
+  },
+  "property_keys": {
+   "bridge_typ": 437,
+   "heading": 839,
+   "lane_numbe": 839,
+   "lane_number": 839,
+   "one_way_ty": 437,
+   "paved": 839,
+   "road_id": 839,
+   "road_type": 839,
+   "origarea": 839,
+   "origlen": 839,
+   "partialDec": 839,
+   "truncated": 839,
+   "bridge_type": 402,
+   "one_way_type": 402
+  },
+  "property_values": {
+   "bridge_typ": {
+    "2": 430,
+    "1": 7
+   },
+   "heading": {
+    "0": 839
+   },
+   "lane_number": {
+    "4": 20,
+    "3": 30,
+    "1": 212,
+    "2": 577
+   },
+   "one_way_ty": {
+    "2": 437
+   },
+   "paved": {
+    "1": 422,
+    "2": 417
+   },
+   "road_type": {
+    "2": 50,
+    "6": 282,
+    "5": 410,
+    "3": 47,
+    "1": 5,
+    "4": 24,
+    "7": 21
+   },
+   "partialDec": {
+    "1": 839
+   },
+   "truncated": {
+    "0": 839
+   }
+  },
+  "n_invalid": 0,
+  "features_outside_tile": 0,
+  "empty_geojson": 0,
+  "unreadable_geojson": [
+   [
+    "AOI_4_Shanghai",
+    "img1227"
+   ],
+   [
+    "AOI_4_Shanghai",
+    "img1890"
+   ]
+  ],
+  "total_km": 66.89990000226291,
+  "per_aoi_km": {
+   "AOI_2_Vegas": 22.621439079925214,
+   "AOI_3_Paris": 7.317917584078796,
+   "AOI_4_Shanghai": 15.558529420916017,
+   "AOI_5_Khartoum": 21.402013917342895
+  },
+  "per_aoi_features": {
+   "AOI_2_Vegas": 201,
+   "AOI_3_Paris": 70,
+   "AOI_4_Shanghai": 166,
+   "AOI_5_Khartoum": 402
+  },
+  "px_len_ratio_geojson_vs_csv": {
+   "count": 38.0,
+   "mean": 1.0000466971177153,
+   "std": 0.00029075399622294196,
+   "min": 0.9999824802698369,
+   "25%": 0.9999990339649871,
+   "50%": 1.0000003428873439,
+   "75%": 1.000001580280325,
+   "max": 1.0017917095774045
+  },
+  "csv_geojson_feature_count_mismatch": [
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img1454",
+    "csv_rows": 15,
+    "n_features": 23
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img1521",
+    "csv_rows": 21,
+    "n_features": 24
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img1539",
+    "csv_rows": 22,
+    "n_features": 24
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img408",
+    "csv_rows": 37,
+    "n_features": 38
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img699",
+    "csv_rows": 7,
+    "n_features": 9
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img767",
+    "csv_rows": 19,
+    "n_features": 26
+   },
+   {
+    "aoi": "AOI_2_Vegas",
+    "img": "img794",
+    "csv_rows": 30,
+    "n_features": 31
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img235",
+    "csv_rows": 1,
+    "n_features": 2
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img307",
+    "csv_rows": 5,
+    "n_features": 7
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img340",
+    "csv_rows": 9,
+    "n_features": 10
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img38",
+    "csv_rows": 7,
+    "n_features": 8
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img406",
+    "csv_rows": 16,
+    "n_features": 18
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img432",
+    "csv_rows": 9,
+    "n_features": 13
+   },
+   {
+    "aoi": "AOI_3_Paris",
+    "img": "img496",
+    "csv_rows": 1,
+    "n_features": 2
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1196",
+    "csv_rows": 44,
+    "n_features": 51
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1227",
+    "csv_rows": 1,
+    "n_features": 0
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1841",
+    "csv_rows": 15,
+    "n_features": 16
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1887",
+    "csv_rows": 14,
+    "n_features": 16
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1890",
+    "csv_rows": 1,
+    "n_features": 0
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img1920",
+    "csv_rows": 28,
+    "n_features": 36
+   },
+   {
+    "aoi": "AOI_4_Shanghai",
+    "img": "img308",
+    "csv_rows": 15,
+    "n_features": 16
+   },
+   {
+    "aoi": "AOI_5_Khartoum",
+    "img": "img410",
+    "csv_rows": 64,
+    "n_features": 65
+   }
+  ]
+ }
+}

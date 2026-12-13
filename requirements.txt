@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+pandas
+scikit-image
+rasterio
+pyproj
+opencv-python
+networkx
+osmnx
+pytest
+

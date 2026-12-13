@@ -1,0 +1,7 @@
+data/*
+!data/manifests/
+venv/
+
+outputs/
+__pycache__
+.pytest_cache

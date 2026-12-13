@@ -1,0 +1,326 @@
+{
+ "mumbai_demo.graphml": {
+  "graph_class": "MultiDiGraph",
+  "directed": true,
+  "multigraph": true,
+  "graph_attrs": {
+   "created_date": "2026-12-13 19:07:59",
+   "created_with": "OSMnx 2.2.0",
+   "crs": "epsg:4326",
+   "simplified": "True"
+  },
+  "n_nodes": 960,
+  "n_edges": 2030,
+  "node_columns": [
+   "y",
+   "x",
+   "street_count",
+   "highway",
+   "geometry"
+  ],
+  "edge_columns": [
+   "osmid",
+   "highway",
+   "lanes",
+   "name",
+   "oneway",
+   "reversed",
+   "length",
+   "geometry",
+   "ref",
+   "bridge",
+   "maxspeed",
+   "access",
+   "tunnel"
+  ],
+  "node_crs": "epsg:4326",
+  "bounds_lonlat": [
+   72.8634676,
+   19.0625372,
+   72.8919733,
+   19.0894137
+  ],
+  "edge_attr_missing_counts": {
+   "osmid": 0,
+   "highway": 0,
+   "lanes": 1854,
+   "name": 1340,
+   "oneway": 0,
+   "reversed": 0,
+   "length": 0,
+   "geometry": 0,
+   "ref": 1999,
+   "bridge": 1965,
+   "maxspeed": 2016,
+   "access": 1966,
+   "tunnel": 2018
+  },
+  "highway": {
+   "residential": 1274,
+   "tertiary": 337,
+   "primary": 112,
+   "secondary": 86,
+   "living_street": 80,
+   "trunk": 38,
+   "tertiary_link": 37,
+   "trunk_link": 33,
+   "primary_link": 22,
+   "unclassified": 7,
+   "['living_street', 'residential']": 2,
+   "secondary_link": 2
+  },
+  "oneway": {
+   "False": 1648,
+   "True": 382
+  },
+  "reversed": {
+   "False": 1192,
+   "True": 810,
+   "[False, True]": 28
+  },
+  "edges_with_geometry_attr_in_file": 998,
+  "parallel_edges_key_gt0": 19,
+  "self_loops": 6,
+  "length_attr_type": "float",
+  "edge_length_m": {
+   "count": 2030.0,
+   "mean": 80.097419589519,
+   "std": 87.60288662153695,
+   "min": 2.1880431416594077,
+   "5%": 7.69555917691912,
+   "50%": 52.113495143217165,
+   "95%": 248.80223844355686,
+   "max": 1250.506902818958
+  },
+  "length_attr_vs_geometry_ratio": {
+   "count": 2030.0,
+   "mean": 1.0013312209237069,
+   "std": 0.002004541614953357,
+   "min": 0.9983015792557527,
+   "5%": 0.998356392287834,
+   "50%": 1.001354994908411,
+   "95%": 1.0042894300148282,
+   "max": 1.004323888527092
+  },
+  "weak_components": 16,
+  "strong_components": 28,
+  "largest_weak": [
+   891,
+   27,
+   17,
+   3,
+   2
+  ],
+  "largest_strong": [
+   877,
+   27,
+   17,
+   3,
+   2
+  ],
+  "largest_strong_frac_nodes": 0.9135416666666667,
+  "degree_hist_undirected": {
+   "0": 2,
+   "1": 255,
+   "2": 66,
+   "3": 542,
+   "4": 94,
+   "5": 1
+  },
+  "total_length_km": 162.59776176672358,
+  "sn5_overlap": {
+   "graph_bbox_overlaps_sn5_extent": true,
+   "n_sn5_tiles_intersecting_bbox": 9,
+   "osm_len_inside_sn5_tiles_m": 10861.28550339889,
+   "osm_len_inside_frac": 0.06679849332109136,
+   "per_tile": [
+    {
+     "chip": 5,
+     "osm_len_m": 2342.8469028476816,
+     "sn5_len_m": 2887.413160484081
+    },
+    {
+     "chip": 158,
+     "osm_len_m": 761.058921934983,
+     "sn5_len_m": 1822.9140676997508
+    },
+    {
+     "chip": 401,
+     "osm_len_m": 709.3347334671073,
+     "sn5_len_m": 1933.8937702497615
+    },
+    {
+     "chip": 650,
+     "osm_len_m": 1519.9268643617888,
+     "sn5_len_m": 2350.922296341533
+    },
+    {
+     "chip": 683,
+     "osm_len_m": 1076.2396639011133,
+     "sn5_len_m": 1188.883589233033
+    },
+    {
+     "chip": 686,
+     "osm_len_m": 270.43863741088535,
+     "sn5_len_m": 1239.2421540997052
+    },
+    {
+     "chip": 821,
+     "osm_len_m": 536.8203101618021,
+     "sn5_len_m": 2387.5227457031906
+    },
+    {
+     "chip": 878,
+     "osm_len_m": 191.40546957492847,
+     "sn5_len_m": 3050.933504032067
+    },
+    {
+     "chip": 965,
+     "osm_len_m": 3453.2139997386007,
+     "sn5_len_m": 3573.830817630761
+    }
+   ],
+   "sn5_over_osm_length_ratio_overall": 1.881504366962719
+  }
+ },
+ "pune_demo.graphml": {
+  "graph_class": "MultiDiGraph",
+  "directed": true,
+  "multigraph": true,
+  "graph_attrs": {
+   "created_date": "2026-12-13 19:09:37",
+   "created_with": "OSMnx 2.2.0",
+   "crs": "epsg:4326",
+   "simplified": "True"
+  },
+  "n_nodes": 1653,
+  "n_edges": 3836,
+  "node_columns": [
+   "y",
+   "x",
+   "street_count",
+   "highway",
+   "junction",
+   "geometry"
+  ],
+  "edge_columns": [
+   "osmid",
+   "highway",
+   "oneway",
+   "reversed",
+   "length",
+   "geometry",
+   "name",
+   "lanes",
+   "ref",
+   "maxspeed",
+   "tunnel",
+   "bridge",
+   "junction",
+   "access"
+  ],
+  "node_crs": "epsg:4326",
+  "bounds_lonlat": [
+   73.8424741,
+   18.5069124,
+   73.8709039,
+   18.5337266
+  ],
+  "edge_attr_missing_counts": {
+   "osmid": 0,
+   "highway": 0,
+   "oneway": 0,
+   "reversed": 0,
+   "length": 0,
+   "geometry": 0,
+   "name": 2048,
+   "lanes": 3416,
+   "ref": 3665,
+   "maxspeed": 3772,
+   "tunnel": 3828,
+   "bridge": 3764,
+   "junction": 3804,
+   "access": 3813
+  },
+  "highway": {
+   "residential": 2450,
+   "tertiary": 687,
+   "living_street": 202,
+   "primary": 199,
+   "trunk": 139,
+   "secondary": 114,
+   "trunk_link": 18,
+   "['living_street', 'residential']": 10,
+   "secondary_link": 9,
+   "primary_link": 5,
+   "tertiary_link": 2,
+   "['trunk', 'trunk_link']": 1
+  },
+  "oneway": {
+   "False": 3104,
+   "True": 732
+  },
+  "reversed": {
+   "False": 2273,
+   "True": 1541,
+   "[False, True]": 22
+  },
+  "edges_with_geometry_attr_in_file": 2116,
+  "parallel_edges_key_gt0": 5,
+  "self_loops": 0,
+  "length_attr_type": "float",
+  "edge_length_m": {
+   "count": 3836.0,
+   "mean": 67.69027915495147,
+   "std": 55.584378483807214,
+   "min": 0.5443607738611415,
+   "5%": 9.963469423698053,
+   "50%": 55.119127761802986,
+   "95%": 167.1670478440222,
+   "max": 565.3417419960912
+  },
+  "length_attr_vs_geometry_ratio": {
+   "count": 3836.0,
+   "mean": 1.0016624340554081,
+   "std": 0.002553272719848206,
+   "min": 0.9987612430439478,
+   "5%": 0.9987697134760134,
+   "50%": 1.001196612312472,
+   "95%": 1.0048144551224527,
+   "max": 1.0048218688518717
+  },
+  "weak_components": 12,
+  "strong_components": 39,
+  "largest_weak": [
+   1628,
+   8,
+   4,
+   2,
+   2
+  ],
+  "largest_strong": [
+   1588,
+   8,
+   5,
+   4,
+   4
+  ],
+  "largest_strong_frac_nodes": 0.9606775559588627,
+  "degree_hist_undirected": {
+   "0": 5,
+   "1": 286,
+   "2": 70,
+   "3": 1040,
+   "4": 248,
+   "5": 4
+  },
+  "total_length_km": 259.65991083839384,
+  "sn5_overlap": {
+   "graph_bbox_overlaps_sn5_extent": false,
+   "n_sn5_tiles_intersecting_bbox": 0,
+   "osm_len_inside_sn5_tiles_m": 0.0,
+   "osm_len_inside_frac": 0.0,
+   "per_tile": []
+  }
+ }
+}
